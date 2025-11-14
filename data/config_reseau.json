@@ -1,0 +1,15 @@
+{
+  "routes": [
+    {"id": "R1", "name": "Main St", "length_m": 1000, "speed_limit_kmh": 50},
+    {"id": "R2", "name": "2nd Ave", "length_m": 800, "speed_limit_kmh": 40}
+  ],
+  "connections": [
+    {"from": "R1", "to": "R2"},
+    {"from": "R2", "to": "R1"}
+  ],
+  "initial_vehicles": [
+  {"id": "V1", "route_id": "R1", "position_m": 0.0, "speed_m_s": 0.0, "desired_speed_kmh": 40},
+  {"id": "V2", "route_id": "R2", "position_m": 100.0, "speed_m_s": 5.0, "desired_speed_kmh": 30}
+  ]
+
+}

@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simulateur-trafic-meryam-bouaziz"
+version = "0.2.0"
+description = "Simulateur de trafic avec feux rouges"
+readme = "README.md"
+requires-python = ">=3.8"
+
+authors = [
+    { name="Mariem Bouaziz", email="bouazizmariem277@gmail.com" }
+]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+numpy = "*"
+pandas = "*"
+matplotlib = "*"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "*"
+pytest-cov = "*"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+license = {text = "MIT"}
+
+dependencies = [
+    "numpy",
+    "pandas",
+    "matplotlib"
+]
+
+

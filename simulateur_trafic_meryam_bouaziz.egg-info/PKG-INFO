@@ -1,0 +1,23 @@
+Metadata-Version: 2.4
+Name: simulateur-trafic-meryam-bouaziz
+Version: 0.1.1
+Summary: Simulateur modulaire de trafic routier
+Home-page: https://github.com/toncompte/simulateur_trafic  # optionnel
+Author: Mariem Bouaziz
+Author-email: Mariem Bouaziz <bouazizmariem277@gmail.com>
+License: MIT
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: numpy
+Requires-Dist: pandas
+Requires-Dist: matplotlib
+
+# simulateur_trafic
+
+Simulateur de trafic routier modulaire développé en Python.
+
+## Installation
+
+```bash
+pip install simulateur_trafic_meryam_bouaziz
+```
